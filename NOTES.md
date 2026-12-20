@@ -35,3 +35,22 @@
 
 - Blind re-solves (autocomplete OFF): **LC 242**, **LC 1**.
 - Start SQL (`sqlite3` install or LeetCode SQL 50).
+
+
+# Study Notes — 2026-12-18 (Day 6)
+
+## What I Did Today
+- Blind-verified (Copilot OFF): **LC 242 Valid Anagram** (`AnagramBlind.java`) & **LC 1 Two Sum** (`TwoSumBlind.java`).
+- Solved with hints (re-solve due 2026-12-19): **LC 49 Group Anagrams** (`GroupAnagram.java`), **Prefix Sum** (`PrefixSum.java`).
+- SQL Day 1 (PostgreSQL, LeetCode SQL 50): **LC 1757**, **LC 584**, **LC 595**, **LC 1148**.
+
+## Patterns & Concepts Learned
+- **LC 49 — Group Anagrams (`HashMap<String, List<String>>`):** Time is **`O(n * k log k)`** *(corrected from `O(n log n)`)* because we have `n` words and sort each length-`k` word (`O(k log k)`). Adding `key` instead of `s` would print the sorted strings (`[[aet, aet]]`) instead of the original words.
+- **Prefix Sum (`Range Sum`):** Subtract `prefix[l - 1]` instead of `prefix[l]` so `nums[l]` *(corrected from `prefix[l]`)* stays included. Handle `l == 0` separately (`return prefix[r]`) because `prefix[-1]` crashes.
+- **SQL `NULL` (LC 584):** `NULL` is a missing/unknown value, so `referee_id != 2` evaluates to **`UNKNOWN`** and `WHERE` drops it — add `OR referee_id IS NULL`. *(corrected)*
+- **SQL Keywords (LC 1148):** `DISTINCT` = remove duplicate rows; `AS` = rename output column; `ORDER BY` = sort ascending/descending. *(added)*
+
+## Mistakes I Made Today
+- Tried jumping into code before understanding the logic (LC 49 & Prefix Sum).
+- Misclicked Shift in LC 595 (`area >+3000000` instead of `>= 3000000`), silently dropping exact `3,000,000` boundary cases.
+- Forgot `prefix[0] = nums[0];` and wrote `O(n)` for LC 49 without tracing `Arrays.sort`.

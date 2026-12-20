@@ -5,7 +5,7 @@ public class PrefixSum {
         if(nums==null){
             throw new IllegalArgumentException("Array can not be null");
         }
-                else if (nums.length == 0) {
+        else if (nums.length == 0) {
             return new int[]{};
         }
         int[] prefix = new int[nums.length];
