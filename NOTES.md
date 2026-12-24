@@ -66,3 +66,16 @@
   Initially wrote l = mid / r = mid (infinite loop on {5, 7}) and while (l < r) (skips {7}).
   Put mid = (l + r) / 2 outside the while loop, wrote = instead of ==, and returned mid instead of -1.
   Typos (BinarySerarch, nums[min]).
+
+# Study Notes — 2026-12-24 (Day 10)
+
+- **LC 704 (Binary Search):** Why `l + (r - l) / 2` instead of `(l + r) / 2`? Java int max is 2,147,483,647 (~2.14 × 10^9). Suppose l = 1.5 × 10^9 and r = 2.0 × 10^9:
+
+(l + r) / 2 adds l + r = 3.5 × 10^9 first → overflows int into a negative number → nums[mid] crashes!
+l + (r - l) / 2 subtracts first (0.5 × 10^9, never overflows!), halves it (0.25 × 10^9), adds to l → 1.75 × 10^9 safely
+
+- **LC 35 (Search Insert):** Why does `return l;` give the insert index when target is missing? so we know the number smaller then the target present in the array
+- **SQL LC 1378 (`LEFT JOIN` vs `INNER JOIN`):**
+  INNER JOIN: keeps only rows that match in both tables.
+  LEFT JOIN: keeps every row from the left table, filling NULL when the right table has no match.
+- **Mistakes today:** typed `r - 1` instead of `r - l`, `SerarchInsert` typo.
