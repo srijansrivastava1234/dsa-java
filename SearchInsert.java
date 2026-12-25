@@ -15,7 +15,7 @@ public class SearchInsert {
                 return mid;
             }
             else if(nums[mid]<target){
-                l = mid+1; 
+                r = mid+1; 
             }
             else if(nums[mid]>target){
                 r = mid-1;

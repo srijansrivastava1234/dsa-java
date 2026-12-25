@@ -79,3 +79,10 @@ l + (r - l) / 2 subtracts first (0.5 × 10^9, never overflows!), halves it (0.25
   INNER JOIN: keeps only rows that match in both tables.
   LEFT JOIN: keeps every row from the left table, filling NULL when the right table has no match.
 - **Mistakes today:** typed `r - 1` instead of `r - l`, `SerarchInsert` typo.
+
+## 2026-12-25 (Day 11)
+
+- **LC 35 Search Insert Position (Blind):** `O(log n)` time, `O(1)` space. Watch `r = mid - 1` when `nums[mid] > target` and `l = mid + 1` when `nums[mid] < target`.
+- **LC 74 Search a 2D Matrix:** `O(log(m * n))` time, `O(1)` space. Virtual 1D index: `row = mid / n`, `col = mid % n`.
+- **SQL 50 — LC 1581:** `LEFT JOIN` + `WHERE t.transaction_id IS NULL` + `GROUP BY v.customer_id`.
+- **SQL 50 — LC 197:** Self-join `Weather w1 JOIN Weather w2` on `w1.recordDate = w2.recordDate + INTERVAL '1 day'` (PostgreSQL) / `DATEDIFF = 1` (MySQL).
