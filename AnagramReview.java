@@ -1,5 +1,5 @@
 import java.util.HashMap;
-public class Anagram {
+public class AnagramReview {
     static boolean isAnagram(String s,String t){
         if(s==null||t==null){
             throw new IllegalArgumentException("Strings must not be null");
@@ -24,9 +24,15 @@ public class Anagram {
         return true;
     }
 
-    public static void main (String[]args){
-        String s = null;
-        String t = "abc";
-        System.out.println(isAnagram(s,t));
+    public static void main(String[] args) {
+    System.out.println("empty -> " + isAnagram("", ""));
+    System.out.println("anagram -> " + isAnagram("anagram", "nagaram"));
+    System.out.println("diff -> " + isAnagram("rat", "car"));
+    System.out.println("len -> " + isAnagram("ab", "a"));
+    try {
+        System.out.println("null -> " + isAnagram(null, "abc"));
+    } catch (IllegalArgumentException e) {
+        System.out.println("null -> caught: " + e.getMessage());
     }
+}
 }

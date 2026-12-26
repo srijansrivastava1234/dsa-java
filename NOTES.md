@@ -86,3 +86,10 @@ l + (r - l) / 2 subtracts first (0.5 × 10^9, never overflows!), halves it (0.25
 - **LC 74 Search a 2D Matrix:** `O(log(m * n))` time, `O(1)` space. Virtual 1D index: `row = mid / n`, `col = mid % n`.
 - **SQL 50 — LC 1581:** `LEFT JOIN` + `WHERE t.transaction_id IS NULL` + `GROUP BY v.customer_id`.
 - **SQL 50 — LC 197:** Self-join `Weather w1 JOIN Weather w2` on `w1.recordDate = w2.recordDate + INTERVAL '1 day'` (PostgreSQL) / `DATEDIFF = 1` (MySQL).
+
+## 2026-12-26 (Day 12)
+
+- **LC 875 Koko Eating Bananas (Guided — blind re-solve due 2026-12-28):** `O(n log M)` time (`M = max(piles)`), `O(1)` space. Binary search on answer `l = 1..max(piles)`; `long hours += (p + mid - 1L) / mid`.
+- **1-Week Blind Reviews Cleared:** `LC 1 Two Sum` (`TwoSumReview.java`, `O(n)` / `O(n)`) & `LC 242 Valid Anagram` (`AnagramReview.java`, `O(n)` / `O(k)`).
+- **Networking Stage 1 (0 -> Basics):** Packets, Client/Server, MAC (local hop) vs IP (end-to-end), Private (`192.168/10/172.16-31`) vs Public + ISP CGNAT, DNS (`53`), Ports, TCP (reliable: HTTP/login/downloads) vs UDP (fast: live voice/gaming), 3-way handshake (`SYN`, `SYN-ACK`, `ACK`), 4-layer TCP/IP model, CIDR (`/24` = 256/254, `/20` = 4096/4094).
+- **Linux / WSL2 Setup Done:** Installed Ubuntu in WSL2 + `iproute2`, `dnsutils`, `traceroute`, `nmap 7.98`, `tcpdump`, `curl`. Ran live `tracert`, `curl.exe -I`, `ip -brief addr`, `ss -tulpn`, `dig`, `nmap -sT` (`127.0.0.1` vs `127.0.0.53:53`), and `tcpdump` ICMP capture.
