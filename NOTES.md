@@ -93,3 +93,10 @@ l + (r - l) / 2 subtracts first (0.5 × 10^9, never overflows!), halves it (0.25
 - **1-Week Blind Reviews Cleared:** `LC 1 Two Sum` (`TwoSumReview.java`, `O(n)` / `O(n)`) & `LC 242 Valid Anagram` (`AnagramReview.java`, `O(n)` / `O(k)`).
 - **Networking Stage 1 (0 -> Basics):** Packets, Client/Server, MAC (local hop) vs IP (end-to-end), Private (`192.168/10/172.16-31`) vs Public + ISP CGNAT, DNS (`53`), Ports, TCP (reliable: HTTP/login/downloads) vs UDP (fast: live voice/gaming), 3-way handshake (`SYN`, `SYN-ACK`, `ACK`), 4-layer TCP/IP model, CIDR (`/24` = 256/254, `/20` = 4096/4094).
 - **Linux / WSL2 Setup Done:** Installed Ubuntu in WSL2 + `iproute2`, `dnsutils`, `traceroute`, `nmap 7.98`, `tcpdump`, `curl`. Ran live `tracert`, `curl.exe -I`, `ip -brief addr`, `ss -tulpn`, `dig`, `nmap -sT` (`127.0.0.1` vs `127.0.0.53:53`), and `tcpdump` ICMP capture.
+
+
+## 2026-12-27 (Day 13)
+- **LC 20 Valid Parentheses:** `O(n)` time, `O(n)` space. `ArrayDeque<Character>` stack; return `stack.isEmpty()` to catch unclosed brackets like `"(("`.
+- **LC 153 Find Min in Rotated Sorted Array:** `O(log n)` time, `O(1)` space. `while (l < r)` prevents infinite loop when `r = mid`; `nums[mid] > nums[r]` -> `l = mid + 1`, else `r = mid`.
+- **Networking Stage 2:** Captured live `~/capture.pcap` (12 packets, 0 dropped). `[S]`=SYN, `[S.]`=SYN-ACK, `[.]`=ACK, `[F.]`=FIN-ACK. Plain HTTP (80) shows full headers/HTML in plaintext; HTTPS (443) encrypts payload via TLS.
+- **SQL 50 (PostgreSQL):** LC 577 (`LEFT JOIN` + `OR b.bonus IS NULL`, 21/21) & LC 1661 (self-join + `ROUND(AVG(...)::numeric, 3)`, 9/9) -> 10 Accepted total.
