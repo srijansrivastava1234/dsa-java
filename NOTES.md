@@ -100,3 +100,10 @@ l + (r - l) / 2 subtracts first (0.5 × 10^9, never overflows!), halves it (0.25
 - **LC 153 Find Min in Rotated Sorted Array:** `O(log n)` time, `O(1)` space. `while (l < r)` prevents infinite loop when `r = mid`; `nums[mid] > nums[r]` -> `l = mid + 1`, else `r = mid`.
 - **Networking Stage 2:** Captured live `~/capture.pcap` (12 packets, 0 dropped). `[S]`=SYN, `[S.]`=SYN-ACK, `[.]`=ACK, `[F.]`=FIN-ACK. Plain HTTP (80) shows full headers/HTML in plaintext; HTTPS (443) encrypts payload via TLS.
 - **SQL 50 (PostgreSQL):** LC 577 (`LEFT JOIN` + `OR b.bonus IS NULL`, 21/21) & LC 1661 (self-join + `ROUND(AVG(...)::numeric, 3)`, 9/9) -> 10 Accepted total.
+
+## 2026-12-28 (Day 14)
+- **LC 875 Koko Eating Bananas (BLIND-VERIFIED #9, Medium):** `O(n log M)` time (`M = max(piles)`), `O(1)` space. Bug caught & fixed: `l` must start at `1` (not `0`, avoids `/ by zero` on `{1}, h=8`).
+- **LC 155 Min Stack:** Parked for 2026-12-29 fresh pass.
+- **Networking Stage 2 (`tshark`):** Installed `tshark`; parsed `~/capture.pcap` (`-r` read, `-Y` Wireshark filter, `-T fields -e` columns). Extracted `http`, `tcp.flags.syn == 1` (both SYN and SYN-ACK; use `and tcp.flags.ack == 0` for initial SYN only), and `http.user_agent`.
+- **SQL 50 (PostgreSQL):** LC 1280 (`CROSS JOIN` + `LEFT JOIN` + `COUNT(e.subject_name)`, 15/15), LC 1934 Medium (`LEFT JOIN` + `ROUND(AVG(CASE WHEN ...), 2)`, 14/14), LC 620 (`id % 2 = 1 AND description <> 'boring' ORDER BY rating DESC`).
+- **OverTheWire Bandit:** Cleared Levels `0 -> 3` over SSH port `2220` (`cat readme`, `cat ./-`, `cat "./--spaces in this filename--"`). Passwords saved locally only.
