@@ -1,28 +1,43 @@
+
 import java.util.ArrayDeque;
 
 public class MinStack {
-    private final ArrayDeque<Integer> stack = new ArrayDeque<>();
-    private final ArrayDeque<Integer> minStack = new ArrayDeque<>();
+
+    private ArrayDeque<Integer> stack = new ArrayDeque<>();
+    private ArrayDeque<Integer> minStack = new ArrayDeque<>();
 
     public void push(int val) {
-        // 1. push val to stack
-        // 2. currentMin = minStack empty ? val : Math.min(val, minStack.peek())
-        // 3. push currentMin to minStack
+        stack.push(val);
+        if (minStack.isEmpty()) {
+            minStack.push(val);
+        } else {
+            minStack.push(Math.min(val, minStack.peek()));
+        }
     }
 
     public void pop() {
-        // if stack.isEmpty() throw new IllegalStateException("Stack is empty");
-        // pop from BOTH stack and minStack
+        if (stack.isEmpty()) {
+            throw new IllegalArgumentException("Stack is Empty");
+        } else {
+            stack.pop();
+            minStack.pop();
+        }
     }
 
     public int top() {
-        // if stack.isEmpty() throw new IllegalStateException("Stack is empty");
-        // return stack.peek();
+        if (stack.isEmpty()) {
+            throw new IllegalArgumentException("Stack is Empty");
+        } else {
+            return stack.peek();
+        }
     }
 
     public int getMin() {
-        // if minStack.isEmpty() throw new IllegalStateException("Stack is empty");
-        // return minStack.peek();
+        if (stack.isEmpty()) {
+            throw new IllegalArgumentException("Stack is Empty");
+        } else {
+            return minStack.peek();
+        }
     }
 
     public static void main(String[] args) {
@@ -38,7 +53,7 @@ public class MinStack {
         ms.pop();
         try {
             System.out.println("empty -> " + ms.getMin());
-        } catch (IllegalStateException e) {
+        } catch (IllegalArgumentException e) {
             System.out.println("empty -> caught: " + e.getMessage());
         }
     }

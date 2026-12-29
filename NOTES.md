@@ -107,3 +107,10 @@ l + (r - l) / 2 subtracts first (0.5 × 10^9, never overflows!), halves it (0.25
 - **Networking Stage 2 (`tshark`):** Installed `tshark`; parsed `~/capture.pcap` (`-r` read, `-Y` Wireshark filter, `-T fields -e` columns). Extracted `http`, `tcp.flags.syn == 1` (both SYN and SYN-ACK; use `and tcp.flags.ack == 0` for initial SYN only), and `http.user_agent`.
 - **SQL 50 (PostgreSQL):** LC 1280 (`CROSS JOIN` + `LEFT JOIN` + `COUNT(e.subject_name)`, 15/15), LC 1934 Medium (`LEFT JOIN` + `ROUND(AVG(CASE WHEN ...), 2)`, 14/14), LC 620 (`id % 2 = 1 AND description <> 'boring' ORDER BY rating DESC`).
 - **OverTheWire Bandit:** Cleared Levels `0 -> 3` over SSH port `2220` (`cat readme`, `cat ./-`, `cat "./--spaces in this filename--"`). Passwords saved locally only.
+
+## 2026-12-29 (Day 15)
+- **LC 20 Valid Parentheses (BLIND-VERIFIED #10):** `O(n)` time, `O(n)` space. `ArrayDeque<Character>` stack; return `stack.isEmpty()`.
+- **LC 153 Find Min in Rotated Sorted Array (BLIND-VERIFIED #11, Medium):** `O(log n)` time, `O(1)` space. `while (l < r)` prevents infinite loop when `r = mid`.
+- **LC 155 Min Stack (Medium — blind re-solve due 2026-12-31):** `O(1)` time for all 4 ops, `O(n)` space. Two equal-height stacks (`stack`, `minStack`). Fixed Windows case-only filename mismatch (`minStack.java` -> `MinStack.java`).
+- **OverTheWire Bandit:** Cleared Levels `4 -> 6` (`file ./-file*`, `find . -type f -size 1033c ! -executable`, `find / -user bandit7 -group bandit6 -size 33c 2>/dev/null`). Passwords saved locally only.
+- **SQL 50 (PostgreSQL):** LC 1075 (`ROUND(AVG(...), 2)`, 8/8) & LC 1251 (`COALESCE(ROUND(... / NULLIF(SUM(u.units), 0), 2), 0)`, 19/19 — `NULLIF` prevents division by zero) -> 15 Accepted total.

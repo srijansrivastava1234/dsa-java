@@ -11,8 +11,8 @@ java FileName
 
 ---
 
-## Progress Summary (as of 2026-12-28 | Day 14, Week 3)
-- **Blind-Verified DSA (9):**
+## Progress Summary (as of 2026-12-29 | Day 15, Week 3)
+- **Blind-Verified DSA (11):**
   - `LC 217` — Contains Duplicate (`ContainsDuplicateBlind.java`)
   - `LC 242` — Valid Anagram (`AnagramBlind.java`, 1-wk review `AnagramReview.java`)
   - `LC 1` — Two Sum (`TwoSumBlind.java`, 1-wk review `TwoSumReview.java`)
@@ -21,16 +21,17 @@ java FileName
   - `LC 121` — Best Time to Buy and Sell Stock (`BuySellStockBlind.java`)
   - `LC 704` — Binary Search (`BinarySearchBlind.java`)
   - `LC 35` — Search Insert Position (`SearchIndexBlind.java`)
-  - `LC 875` — Koko Eating Bananas (`KokoBananaBlind.java`)
-- **Accepted / Guided DSA (3):**
+  - `LC 875` — Koko Eating Bananas (`KokoBananaBlind.java`) — *Medium*
+  - `LC 20` — Valid Parentheses (`ValidParenthesisBlind.java`)
+  - `LC 153` — Find Min in Rotated Sorted Array (`FindMinRotatedBlind.java`) — *Medium*
+- **Accepted / Guided DSA (2):**
   - `LC 74` — Search a 2D Matrix (`Search2DMatrix.java`) — *Accepted on LeetCode (0 ms)*
-  - `LC 20` — Valid Parentheses (`ValidParenthesis.java`) — *blind re-solve due 2026-12-29*
-  - `LC 153` — Find Min in Rotated Sorted Array (`FindMinRotated.java`) — *blind re-solve due 2026-12-29*
-- **SQL 50 (13):** `LC 1757`, `LC 584`, `LC 595`, `LC 1148`, `LC 596`, `LC 1378`, `LC 1581`, `LC 197`, `LC 577`, `LC 1661`, `LC 1280`, `LC 1934` (Med), `LC 620`
+  - `LC 155` — Min Stack (`MinStack.java`) — *Medium, blind re-solve due 2026-12-31*
+- **SQL 50 (15):** `LC 1757`, `LC 584`, `LC 595`, `LC 1148`, `LC 596`, `LC 1378`, `LC 1581`, `LC 197`, `LC 577`, `LC 1661`, `LC 1280`, `LC 1934` (Med), `LC 620`, `LC 1075`, `LC 1251`
 - **Networking, Linux & Security Labs (WSL2 Ubuntu):**
   - Stage 1 Foundations: packets, IP/MAC, private/public + CGNAT, DNS, ports, TCP/UDP, 3-way handshake, TCP/IP model, CIDR.
   - Stage 2 Tools: `ip`, `ss`, `dig`, `nmap 7.98`, `tcpdump` (`.pcap` capture), `tshark` (Wireshark-syntax filters).
-  - OverTheWire Bandit: Levels `0 -> 3` cleared (SSH port `2220`).
+  - OverTheWire Bandit: Levels `0 -> 6` cleared (SSH port `2220`).
 - **Core Java / OOP:** `BankAccount.java`, `FindMax` (`practice.java`)
 - **Baseline Arrays / Two Pointers:** `Palindrome.java`, `zero.java`, `pair.java`, `Slidingwindow.java`, `Duplicate.java`
 
@@ -44,4 +45,5 @@ java FileName
 - **Day 11 (`2026-12-25`):** Blind `LC 35`, `LC 74` (Accepted `0 ms`), SQL `LC 1581`, `197`.
 - **Day 12 (`2026-12-26`):** `LC 875`, 1-wk reviews `LC 1` & `LC 242`, WSL2 Ubuntu + toolkit, Networking Stage 1, `nmap` & `tcpdump` labs.
 - **Day 13 (`2026-12-27`):** `LC 20`, `LC 153`, live `capture.pcap` handshake/HTTP inspection, SQL `LC 577`, `1661`.
-- **Day 14 (`2026-12-28`):** Blind `LC 875` (`KokoBananaBlind.java`, #9), `tshark` filters, SQL `LC 1280`, `1934` (Med), `620`, OverTheWire Bandit Levels `0 -> 3`.
+- **Day 14 (`2026-12-28`):** Blind `LC 875` (#9), `tshark` filters, SQL `LC 1280`, `1934` (Med), `620`, Bandit `0 -> 3`.
+- **Day 15 (`2026-12-29`):** Blind `LC 20` (#10) & `LC 153` (#11, Med), `LC 155 MinStack`, SQL `LC 1075` & `1251` (`NULLIF`), Bandit `4 -> 6`.
