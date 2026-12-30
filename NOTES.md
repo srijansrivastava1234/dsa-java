@@ -114,3 +114,10 @@ l + (r - l) / 2 subtracts first (0.5 × 10^9, never overflows!), halves it (0.25
 - **LC 155 Min Stack (Medium — blind re-solve due 2026-12-31):** `O(1)` time for all 4 ops, `O(n)` space. Two equal-height stacks (`stack`, `minStack`). Fixed Windows case-only filename mismatch (`minStack.java` -> `MinStack.java`).
 - **OverTheWire Bandit:** Cleared Levels `4 -> 6` (`file ./-file*`, `find . -type f -size 1033c ! -executable`, `find / -user bandit7 -group bandit6 -size 33c 2>/dev/null`). Passwords saved locally only.
 - **SQL 50 (PostgreSQL):** LC 1075 (`ROUND(AVG(...), 2)`, 8/8) & LC 1251 (`COALESCE(ROUND(... / NULLIF(SUM(u.units), 0), 2), 0)`, 19/19 — `NULLIF` prevents division by zero) -> 15 Accepted total.
+
+## 2026-12-30 (Day 16)
+- **LC 121 Best Time to Buy and Sell Stock (1-Week Blind Review CLEARED):** `BuySellStockReview.java`, `O(n)` time, `O(1)` space, 6/6 tests. Must buy before selling (`[7, 1, 5]` -> `4`, not `6`).
+- **LC 33 Search in Rotated Sorted Array (Medium — blind re-solve due 2027-01-01):** `SearchRotated.java`, `O(log n)` time, `O(1)` space, 6/6 tests. At each `mid`, one half (`nums[l] <= nums[mid]`) is sorted.
+- **LC 3 Longest Substring Without Repeating Characters (Medium — blind re-solve due 2027-01-01):** `SubstringWithoutDup.java`, `O(n)` time, `O(min(n, k))` space, 6/6 tests. Sliding window + `HashSet`; shrink `l` while duplicate exists.
+- **OverTheWire Bandit:** Cleared Levels `7 -> 10` (`grep millionth data.txt`, `sort data.txt | uniq -u`, `strings data.txt | grep "=="`). Passwords saved locally only.
+- **SQL 50 (PostgreSQL):** LC 1633 (`100.0 * COUNT(DISTINCT user_id) / (SELECT COUNT(*) FROM Users)`, 14/14) & LC 1211 (`rating::numeric / position`, `AVG(CASE WHEN rating < 3 THEN 100.0 ELSE 0 END)`, 14/14) -> 17 Accepted total.
