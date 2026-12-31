@@ -121,3 +121,11 @@ l + (r - l) / 2 subtracts first (0.5 × 10^9, never overflows!), halves it (0.25
 - **LC 3 Longest Substring Without Repeating Characters (Medium — blind re-solve due 2027-01-01):** `SubstringWithoutDup.java`, `O(n)` time, `O(min(n, k))` space, 6/6 tests. Sliding window + `HashSet`; shrink `l` while duplicate exists.
 - **OverTheWire Bandit:** Cleared Levels `7 -> 10` (`grep millionth data.txt`, `sort data.txt | uniq -u`, `strings data.txt | grep "=="`). Passwords saved locally only.
 - **SQL 50 (PostgreSQL):** LC 1633 (`100.0 * COUNT(DISTINCT user_id) / (SELECT COUNT(*) FROM Users)`, 14/14) & LC 1211 (`rating::numeric / position`, `AVG(CASE WHEN rating < 3 THEN 100.0 ELSE 0 END)`, 14/14) -> 17 Accepted total.
+
+## 2026-12-31 (Day 17)
+- **Signatures & `main()` Template:** Return type from the final sentence (`int`, `boolean`, `int[]`, `List<...>`); `main()` runs inline tests + `try/catch` for `null`.
+- **LC 704 Binary Search (1-Week Review CLEARED):** `BinarySearchReview.java`, `O(log n)` time, `O(1)` space. Fixed `r = nums.length - 1` + `while (l <= r)` (caught first-element miss `{1,2,3}/1`).
+- **LC 155 Min Stack (BLIND-VERIFIED #12, Medium):** `MinStackBlind.java`, `O(1)` all 4 ops, `O(n)` space.
+- **LC 11 Container With Most Water (BLIND-VERIFIED #13, Medium):** `MaxArea.java`, `O(n)` time, `O(1)` space, written 100% independently (signature + body + `main()`). Move shorter wall inward (`l++` if `height[l] < height[r]`).
+- **OverTheWire Bandit:** Reached `bandit12` (`base64 -d`, `tr` ROT13). Going forward: solve without spoon-fed commands.
+- **SQL 50 (PostgreSQL):** LC 1193 Monthly Transactions I (Medium, 16/16, `TO_CHAR` + `SUM(CASE WHEN ... ELSE 0 END)`) -> 18 Accepted total.
