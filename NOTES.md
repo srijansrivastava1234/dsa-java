@@ -129,3 +129,10 @@ l + (r - l) / 2 subtracts first (0.5 × 10^9, never overflows!), halves it (0.25
 - **LC 11 Container With Most Water (BLIND-VERIFIED #13, Medium):** `MaxArea.java`, `O(n)` time, `O(1)` space, written 100% independently (signature + body + `main()`). Move shorter wall inward (`l++` if `height[l] < height[r]`).
 - **OverTheWire Bandit:** Reached `bandit12` (`base64 -d`, `tr` ROT13). Going forward: solve without spoon-fed commands.
 - **SQL 50 (PostgreSQL):** LC 1193 Monthly Transactions I (Medium, 16/16, `TO_CHAR` + `SUM(CASE WHEN ... ELSE 0 END)`) -> 18 Accepted total.
+
+## 2027-01-01 (Day 18)
+- **LC 33 Search in Rotated Sorted Array (BLIND-VERIFIED #14, Medium):** `SearchRotatedBlind.java`, `O(log n)` time, `O(1)` space, 6/6 tests.
+- **LC 3 Longest Substring Without Repeating Characters (BLIND-VERIFIED #15, Medium):** `LongestSubstringBlind.java`, `O(n)` time, `O(min(n, k))` space, 6/6 tests.
+- **OverTheWire Bandit `12 -> 13`:** Unwrapped nested binary archive (`xxd -r`, `file`, `gunzip`, `bunzip2`, `tar -xf`) to reach `bandit13`.
+- **Recall fixes:** `LC 11` is `O(n)` time / `O(1)` space; `CASE WHEN` without `ELSE 0` returns `NULL`; `LC 35` returns letter `l` (not digit `1`).
+- *(SQL skipped today by choice — at `18 / 50`. Planned day off tomorrow `2027-01-02`.)*
